@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0d47a1"><meta name="description" content="Заметки с офлайн-режимом и WebAssembly"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"><title>PWA «Заметка»</title></head>
+<body><main><header><img src="icon.png" width="48" height="48" alt=""><div><h1>Моя заметка — версия 2</h1><p>Практическая работа № 4 · Вариант 11</p></div></header>
+<section><h2>Заметка</h2><label for="note">Текст заметки</label><textarea id="note" rows="4" placeholder="Введите текст — он сохранится локально"></textarea><p id="saved" role="status">Текст сохраняется автоматически</p></section>
+<section><h2>WebAssembly</h2><p>Вычисление квадрата числа 7</p><button id="square" disabled>Вычислить квадрат (Wasm)</button><p class="output" id="result" role="status">Результат: —</p></section>
+<section><h2>JavaScript и WebAssembly</h2><p>Факториал 12, 100 000 вызовов каждой функции</p><button id="bench" disabled>Сравнить время выполнения</button><pre id="benchmark" role="status">Результаты появятся после запуска</pre></section>
+<footer><span id="net" role="status"></span> · <span id="sw">Service Worker: регистрация</span></footer></main><script src="app.js"></script></body></html>
